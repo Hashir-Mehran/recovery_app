@@ -1,0 +1,6 @@
+streamlit==1.52.0
+pandas
+plotly
+fpdf
+reportlab
+python-dateutil
